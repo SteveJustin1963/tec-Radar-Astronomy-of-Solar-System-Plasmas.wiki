@@ -1,6 +1,11 @@
-Welcome to the tec-Radar-Astronomy-of-Solar-System-Plasmas wiki!
+# ref
 
-Yes! A lot of what's described in the document *Radar Astronomy of Solar System Plasmas* involves high-power radar transmitters, large antennas, and space probes, but some experiments can be adapted to a DIY amateur level, especially with modern technology. Here are some ideas:
+- https://techlib.com/electronics/vlfwhistle.htm
+- http://www.vlf.it/fritz/pocketrx.html
+
+
+
+A lot of what's described in the document *Radar Astronomy of Solar System Plasmas.pdf* involves high-power radar transmitters, large antennas, and space probes, but some experiments can be adapted to a DIY amateur level, especially with modern technology. Here are some ideas:
 
 ### **1. Moon Radar Reflections**
 - The document discusses radar reflections off the Moon to study plasma density. While high-powered transmitters were used, modern Software-Defined Radios (SDRs) and amateur radio equipment can achieve moon bounce (EME, Earth-Moon-Earth) communication. A large enough dish (3m+) or an array of Yagi antennas with a powerful amplifier (100W+) could allow for rudimentary lunar radar experiments.
