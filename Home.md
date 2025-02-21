@@ -2,7 +2,7 @@
 
 - https://techlib.com/electronics/vlfwhistle.htm
 - http://www.vlf.it/fritz/pocketrx.html
-
+- (google) VLF+Receiver+cct
 
 
 A lot of what's described in the document *Radar Astronomy of Solar System Plasmas.pdf* involves high-power radar transmitters, large antennas, and space probes, but some experiments can be adapted to a DIY amateur level, especially with modern technology. Here are some ideas:
